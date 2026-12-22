@@ -1,0 +1,11 @@
+{
+  "name": "levellens-research",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence-linked parser for timestamped market research notes and hypothetical paper-risk scenarios.",
+  "license": "MIT",
+  "main": "web/engine.js",
+  "scripts": {"test": "node --test test/*.test.cjs", "demo": "node bin/levellens.cjs test/fixtures.txt"},
+  "engines": {"node": ">=18"},
+  "bin": {"levellens": "./bin/levellens.cjs"}
+}
