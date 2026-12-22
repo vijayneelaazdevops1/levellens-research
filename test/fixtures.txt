@@ -1,0 +1,7 @@
+[00:12] Support 98
+[00:25] Resistance 104
+[00:40] No-trade 99-101
+[01:03] Pivot 100
+[01:20] VWAP 100.5
+[01:50] Target maybe 106 or 108
+[02:05] If price moves above 105 wait for confirmation
